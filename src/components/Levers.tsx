@@ -17,7 +17,7 @@ export function Levers({ levers, country, settings, unit, onApply }: Props) {
   const categoryLabel = (id: string) => country.categories.find((c) => c.id === id)?.label ?? id;
 
   return (
-    <section className="rounded-2xl border border-line bg-surface p-5" aria-labelledby="levers-heading">
+    <section className="card p-5 sm:p-6" aria-labelledby="levers-heading">
       <h2 id="levers-heading" className="font-semibold">
         Your top 3 levers
       </h2>

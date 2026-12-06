@@ -88,7 +88,7 @@ export function Optimizer() {
         </p>
       )}
 
-      <section className="rounded-2xl border border-line bg-surface p-5 sm:p-6" aria-labelledby="summary-heading">
+      <section className="card p-5 sm:p-6" aria-labelledby="summary-heading">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
             <h2 id="summary-heading" className="text-sm text-ink-2">

@@ -33,7 +33,7 @@ const confidenceLabel: Record<Confidence, string> = {
 export function CategoryCard({ category, result, country, selection, settings, color, onSelect }: Props) {
   const change = result.value - result.baseline;
   return (
-    <article className="rounded-2xl border border-line bg-surface p-5" aria-labelledby={`cat-${category.id}`}>
+    <article className="card p-5 sm:p-6" aria-labelledby={`cat-${category.id}`}>
       <header className="flex items-start justify-between gap-3">
         <div className="flex items-center gap-2">
           <span
@@ -79,10 +79,10 @@ export function CategoryCard({ category, result, country, selection, settings, c
                       role="radio"
                       aria-checked={active}
                       onClick={() => onSelect(category.id, dim.id, opt.id)}
-                      className={`rounded-full border px-3 py-1.5 text-sm transition-colors ${
+                      className={`rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors ${
                         active
-                          ? "border-ink bg-ink text-page"
-                          : "border-line bg-surface hover:border-axis hover:bg-surface-2"
+                          ? "bg-ink text-page shadow-[inset_0_0_0_1.5px_var(--ink)]"
+                          : "bg-surface-2 text-ink-2 shadow-[inset_0_0_0_1.5px_var(--line)] hover:text-ink hover:shadow-[inset_0_0_0_1.5px_var(--axis)]"
                       }`}
                     >
                       {opt.label}
