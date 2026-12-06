@@ -20,7 +20,7 @@ export function Equivalents({ country, settings, diff, unit, onUnit }: Props) {
   const amount = Math.abs(diff) >= 0.05 ? Math.abs(diff) : null;
 
   return (
-    <section className="rounded-2xl border border-line bg-surface p-5" aria-labelledby="eq-heading">
+    <section className="card p-5 sm:p-6" aria-labelledby="eq-heading">
       <h2 id="eq-heading" className="font-semibold">
         In everyday terms
       </h2>

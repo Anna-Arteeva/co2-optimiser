@@ -11,7 +11,7 @@ export function SourcesPanel({ country }: { country: Country }) {
   const sources = [...used].map((id) => ({ id, ...data.sources[id] })).filter((s) => s.title);
 
   return (
-    <section className="mt-10 rounded-2xl border border-line bg-surface p-5" aria-labelledby="sources-heading">
+    <section className="card mt-10 p-5 sm:p-6" aria-labelledby="sources-heading">
       <h2 id="sources-heading" className="font-semibold">
         Sources and method
       </h2>
