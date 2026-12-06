@@ -64,7 +64,7 @@ export function CategoryCard({ category, result, country, selection, settings, c
           const current = selectedOption(dim, selection[category.id]?.[dim.id]);
           return (
             <fieldset key={dim.id}>
-              <legend className="text-sm font-medium">
+              <legend className="text-sm font-bold">
                 {dim.label}
                 {dim.note && <span className="ml-1 font-normal text-muted">· {dim.note}</span>}
               </legend>
