@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "CO2 Optimiser",
+  title: "CO2 Optimizer",
   description:
     "Start from your country's average CO2 footprint, switch lifestyle options and see which changes matter most.",
 };
