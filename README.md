@@ -1,4 +1,4 @@
-# CO2 Optimiser
+# CO2 Optimizer
 
 A sandbox that starts from the average CO2 footprint of your country (Germany, USA, UAE) and shows which lifestyle changes move it the most. Product spec: [`docs/PRD.md`](docs/PRD.md).
 

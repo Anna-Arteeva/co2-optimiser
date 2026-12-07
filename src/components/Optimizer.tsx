@@ -59,8 +59,8 @@ export function Optimizer() {
     <div className="mx-auto w-full max-w-6xl px-4 pb-16 sm:px-6">
       <header className="flex flex-wrap items-center justify-between gap-4 py-6">
         <div>
-          <h1 className="text-xl font-semibold tracking-tight">CO2 Optimiser</h1>
-          <p className="text-sm text-ink-2">What your footprint is made of, and which changes move it most.</p>
+          <h1 className="text-xl font-semibold tracking-tight">CO2 Optimizer</h1>
+          <p className="text-sm text-ink-2">Learn what your footprint is made of and what you can do to reduce it.</p>
         </div>
         <div className="flex flex-wrap items-center gap-3">
           <div role="radiogroup" aria-label="Country" className="flex rounded-full border border-line bg-surface p-1">
@@ -205,7 +205,7 @@ function ShareButton({ summary }: { summary: string }) {
     const url = window.location.href;
     try {
       if (navigator.share && window.matchMedia("(pointer: coarse)").matches) {
-        await navigator.share({ title: "CO2 Optimiser", text: summary, url });
+        await navigator.share({ title: "CO2 Optimizer", text: summary, url });
         return;
       }
       await navigator.clipboard.writeText(`${summary} ${url}`);
