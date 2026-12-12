@@ -24,23 +24,7 @@ export function Equivalents({ country, settings, diff, unit, onUnit }: Props) {
       <h2 id="eq-heading" className="font-semibold">
         In everyday terms
       </h2>
-      <div className="mt-2 flex flex-wrap gap-2" role="radiogroup" aria-label="Comparison unit">
-        {country.equivalents.map((e) => (
-          <button
-            key={e.id}
-            role="radio"
-            aria-checked={e.id === eq.id}
-            onClick={() => onUnit(e.id)}
-            className={`rounded-full border px-3 py-1 text-sm ${
-              e.id === eq.id ? "border-ink bg-ink text-page" : "border-line hover:bg-surface-2"
-            }`}
-          >
-            <span aria-hidden>{unitIcon[e.id]}</span> {e.label.split(" (")[0]}
-          </button>
-        ))}
-      </div>
-
-      <div className="mt-5">
+      <div className="mt-2">
         {amount === null ? (
           <p className="text-sm text-ink-2">
             1 tonne of CO2e is about{" "}
@@ -63,6 +47,22 @@ export function Equivalents({ country, settings, diff, unit, onUnit }: Props) {
           {eq.basis}
           {eq.id === "flight" && !settings.includeNonCo2 && " CO2 only, without non-CO2 effects."}
         </p>
+      </div>
+
+      <div className="mt-4 flex flex-wrap gap-2" role="radiogroup" aria-label="Comparison unit">
+        {country.equivalents.map((e) => (
+          <button
+            key={e.id}
+            role="radio"
+            aria-checked={e.id === eq.id}
+            onClick={() => onUnit(e.id)}
+            className={`rounded-full border px-3 py-1 text-sm ${
+              e.id === eq.id ? "border-ink bg-ink text-page" : "border-line hover:bg-surface-2"
+            }`}
+          >
+            <span aria-hidden>{unitIcon[e.id]}</span> {e.label.split(" (")[0]}
+          </button>
+        ))}
       </div>
     </section>
   );
